@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #241b1d 0%, #651215 50%, #6b676d 100%);
+    color: #cdd8eb;
+    min-height: 100vh;
+    padding: 40px 20px;
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.logo i {
+    font-size: 3.5rem;
+    color: #a3a8b7;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #cdd8eb;
+}
+
+header p {
+    font-size: 1.3rem;
+    color: #a3a8b7;
+}
+
+.form-card, .table-card {
+    background: rgba(36, 27, 29, 0.85);
+    backdrop-filter: blur(16px);
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 50px;
+    border: 1px solid #6b676d;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+}
+
+.form-card h2, .table-card h2 {
+    text-align: center;
+    margin-bottom: 32px;
+    font-size: 2.2rem;
+    color: #cdd8eb;
+}
+
+.form-group {
+    margin-bottom: 28px;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #cdd8eb;
+}
+
+.form-group label i {
+    color: #a3a8b7;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #6b676d;
+    border-radius: 12px;
+    background: #241b1d;
+    color: #cdd8eb;
+}
+
+.btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.btn-save {
+    background: linear-gradient(90deg, #a3a8b7, #cdd8eb);
+    color: #241b1d;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+th, td {
+    padding: 16px;
+    text-align: left;
+}
+
+th {
+    background: #651215;
+    color: #cdd8eb;
+}
+
+tbody tr {
+    background: rgba(36, 27, 29, 0.8);
+    border-radius: 12px;
+}
+
+.edit-btn, .delete-btn {
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    margin: 0 8px;
+}
+
+.edit-btn { color: #a3a8b7; }
+.delete-btn { color: #651215; }
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    color: #a3a8b7;
+}
